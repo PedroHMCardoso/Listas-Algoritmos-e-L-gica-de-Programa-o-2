@@ -1,0 +1,3 @@
+Cod_Cli,Nome,Endereco,Fone
+1,Pedro Henrique,Rua A,123456789
+2,Gustavo,Rua D,7412369854

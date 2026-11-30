@@ -1,0 +1,3 @@
+numero, nome, nota1, nota2
+6, q, 2, 4
+6, q, 2, 4
